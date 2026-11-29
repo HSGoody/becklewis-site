@@ -367,6 +367,38 @@
     .property-link span { border-bottom: 1px solid var(--accent); }
     .property-link:hover span { color: color-mix(in srgb, var(--accent) 70%, white); }
 
+
+    /* Film announcement: distinct from the rights catalogue */
+    .film-announcement {
+      margin-top: 46px;
+      padding: clamp(24px, 4vw, 38px);
+      border: 1px solid rgba(242, 183, 5, 0.34);
+      border-radius: 18px;
+      background:
+        radial-gradient(500px 220px at 100% 0, rgba(232, 92, 13, 0.13), transparent 70%),
+        rgba(5, 8, 12, 0.70);
+      box-shadow: 0 20px 54px var(--shadow);
+    }
+    .film-announcement .eyebrow { margin-bottom: 14px; }
+    .film-announcement h2 {
+      margin: 0 0 15px;
+      font-size: clamp(1.7rem, 3.5vw, 2.5rem);
+      line-height: 1.15;
+    }
+    .film-announcement p {
+      max-width: 78ch;
+      color: rgba(237, 239, 242, 0.83);
+      line-height: 1.7;
+      margin: 0 0 12px;
+    }
+    .film-announcement .film-meta {
+      color: var(--bl-gold);
+      font-size: 0.91rem;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+    }
+    .film-announcement .property-link { margin-top: 8px; }
+
     .availability {
       display: grid;
       grid-template-columns: 1.2fr 0.8fr;
@@ -614,6 +646,16 @@
             <a class="property-link" href="dominion-house.html"><span>Explore the Dominion House books</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           </div>
         </article>
+      </section>
+
+
+      <section class="film-announcement" aria-labelledby="man-or-bear-film-heading">
+        <p class="eyebrow"><i class="fa-solid fa-clapperboard" aria-hidden="true"></i> &nbsp; From page to screen</p>
+        <h2 id="man-or-bear-film-heading">Man or Bear: an independent short film</h2>
+        <p><em>Man or Bear</em>, a Beck Lewis story set in the Dead Ends world, is being adapted into an independent short film. The project brings the dark suspense and distinctive characters of the fiction to the screen.</p>
+        <p>A joint production by <strong>Goody &amp; Grant Narrative Works Ltd</strong> and <strong>Spore Media</strong> (Todd Franklin), directed by <strong>David Hinds</strong>.</p>
+        <p class="film-meta">Filming planned for December 2026 &bull; Release anticipated in 2027</p>
+        <a class="property-link" href="dead-ends.html"><span>Discover the Dead Ends stories</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
       </section>
 
       <section class="availability" aria-label="Rights availability and enquiry information">
