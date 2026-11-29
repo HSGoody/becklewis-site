@@ -1,0 +1,140 @@
+schema_version: '1.1'
+record_type: book_semantic_metadata
+title: Gaunt House
+author: Beck Lewis
+series:
+  name: Dead Ends
+  position: 5
+  reading_order:
+  - Double Take
+  - Open Wound
+  - Safe Space
+  - Cold Trail
+  - Gaunt House
+language: en-GB
+spoiler_policy: spoiler-free
+genre:
+  primary: Psychological thriller
+  subgenres:
+  - Domestic suspense
+  - British police procedural
+  - Creepy-house suspense
+  basis: Literary interpretation
+tone:
+- Claustrophobic
+- Unsettling
+- Suspicious
+- Darkly funny in places
+- Intimate
+- Escalating physical danger
+setting:
+  period: Contemporary; late summer into early autumn, with a later epilogue
+  locations:
+  - Gaunt House, Ashby Folville, Leicestershire
+  - Leicester
+  - The Dead End Duncans’ temporary Soar Lane office
+narrative:
+  structure: Rachel’s first-person present-tense narration intercut with third-person present-tense police
+    viewpoints, including Josie, Rob and Walker.
+  effect: Readers move between Rachel’s private fears and an investigation whose assumptions are also
+    subject to revision.
+themes:
+- Trust in one’s own perceptions
+- Care and protection used as control
+- Coercion within domestic relationships
+- Justice, punishment and rehabilitation
+- Isolation and credibility
+- Agency and practical independence
+reader_fit:
+  likely_appeal:
+  - Unsettling domestic environments
+  - Twists involving mistaken assumptions
+  - An observant, literal-minded heroine
+  - Recurring British police ensemble
+  - Psychological suspense with black humour
+  less_suitable_for:
+  - Supernatural haunted-house fiction
+  - Gentle cosy crime
+  - A completely self-contained procedural with every series thread resolved
+  status: Interpretive positioning hypotheses
+content_guidance:
+  audience: Adult
+  topics:
+  - Coercive and emotionally abusive relationships
+  - Infidelity and sexual references
+  - Strong language
+  - Violence and death
+  - Drugging and loss of autonomy
+  - Confinement and psychological cruelty
+  - Disturbing bodily and sanitation details
+discoverability:
+  concepts:
+  - British psychological thriller
+  - creepy house thriller
+  - domestic suspense
+  - isolated country house
+  - family secrets
+  - coercive control
+  - Leicestershire crime
+  - female-led suspense
+  - police ensemble
+  qualification: Semantic concepts, not tested search keywords or confirmed retail categories
+logline: After believing she has killed her detective husband, Rachel hides at her great-aunt’s secluded
+  house, only to find that her sanctuary may be more dangerous than the life she escaped.
+premise: Believing she has killed her detective husband, Rachel seeks refuge with an elderly aunt, but
+  disturbing incidents make her question both her safety and her hostess’s identity. Meanwhile, Josie
+  investigates the husband’s suspected corruption.
+main_characters:
+- name: Rachel Scabbard
+  role: A woman leaving a controlling marriage, whose precise observations and need for order shape the
+    house narrative.
+- name: Annie Glover
+  role: The elderly aunt offering Rachel accommodation at Gaunt House.
+- name: Alfie Taylor
+  role: A handyman with a longstanding connection to the house.
+- name: DC Josie Kaminski
+  role: A detective investigating her colleague Greg Scabbard.
+- name: DS Rob Joseph and DC Walker Smith
+  role: Josie’s fellow Dead End Duncans.
+- name: DCI Bashir Panahi
+  role: A visiting Metropolitan Police detective with a prior connection to Josie.
+unique_selling_points:
+- A psychologically unsettling country-house refuge whose familiarity begins to unravel.
+- A domestic suspense narrative intercut with an ongoing British police investigation.
+- An observant protagonist whose doubts about memory, identity and safety fuel the mystery.
+- Part of the Leicester-set Dead Ends series, with DC Josie Kaminski investigating police corruption.
+approved_sales_blurb: 'Who can you turn to when you’ve committed a terrible crime?
+
+
+  Rachel has killed her lying and cheating husband. Trouble is, he was a police detective and there’s
+  no chance the police will believe Rachel’s side of the story.
+
+
+  At Gaunt House, her great-aunt’s secluded country home, Rachel hopes for time to think. Aunt Annie is
+  welcoming, if more than a little strange. Annie doesn’t seem to be the aunt Rachel remembers from childhood.
+  Annie’s stories, the pictures in the photo albums – none of it matches up.
+
+
+  And then the noises in the night start…
+
+
+  DC Josie Kaminski knows Rachel’s husband was a corrupt cop and needs Rachel’s testimony to uncover the
+  truth. Little does she realise that the closer she gets to Rachel and Gaunt House, the more she’s putting
+  herself in danger.
+
+
+  Rachel thought married life was the worst thing that could happen to her. She’s about to discover how
+  wrong she was.'
+purchase_link: https://readerlinks.com/l/5776141
+faq:
+- question: What series is Gaunt House in?
+  answer: Dead Ends, Book 5.
+- question: Where is it set?
+  answer: Primarily at a secluded house in Leicestershire, with police investigations linked to Leicester.
+- question: Is Gaunt House supernatural?
+  answer: It uses unsettling house-mystery atmosphere, but is positioned as psychological suspense rather
+    than supernatural horror.
+- question: Who is the main investigator?
+  answer: DC Josie Kaminski investigates the suspected corruption of Rachel’s detective husband.
+source_note: Adapted from the existing Gaunt House public semantic record; sales blurb supplied and approved
+  by the author.

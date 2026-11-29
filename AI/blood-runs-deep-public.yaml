@@ -1,0 +1,302 @@
+schema_version: '1.0'
+record_type: book_semantic_metadata
+title: Blood Runs Deep
+author: Beck Lewis
+series:
+  name: Dominion House
+  position: 3
+  former_series_name: Mercia
+  recurring_investigators:
+  - DC Ash Rigney
+  - Caleb Barrett
+  - DC Hari Singh
+  - DS Marcus Wain
+  - DI Maggie Shaw
+identifiers: {}
+language: en-GB
+setting:
+  primary: Worcester and the surrounding West Mercia region, England
+  region: Worcestershire, Herefordshire and the English Midlands
+  key_locations:
+  - Dominion House, Worcester
+  - Monnow Court, Worcester
+  - Worcester city centre
+  - Birmingham
+  - Redditch
+  - Herefordshire
+  - Uganda (overseas investigative links)
+  period: Near-contemporary January, following the events of Bitter Dead Men
+genre:
+  primary: Crime fiction
+  secondary:
+  - Police procedural
+  - British regional crime
+  - Crime thriller
+  - Medical crime thriller
+  - Social realism
+  - Midlands noir
+  - Psychological crime
+narrative:
+  viewpoints:
+  - character: DC Ash Rigney
+    person: third-person limited
+    function: Philosophically unconventional detective negotiating identity, evidence and human connection.
+  - character: Caleb Barrett
+    person: third-person limited
+    function: Former detective now working privately, pursuing a client's case outside police constraints.
+  - character: DC Hari Singh
+    person: third-person limited
+    function: Investigator whose instinctive warmth is tested by personal and professional pressures.
+  - character: DS Marcus Wain
+    person: third-person limited
+    function: Supervisory and team viewpoint, balancing evidence, procedure and loyalty.
+  style:
+  - Methodical, evidence-led investigation
+  - Alternating close third-person perspectives
+  - Clinical forensic observation
+  - Philosophical introspection
+  - Character-driven ensemble storytelling
+  - Dry humour amid disturbing subject matter
+  - Escalating suspense
+semantic_identity:
+  regional_identity:
+  - Worcestershire crime fiction
+  - West Mercia police procedural
+  - Midlands noir
+  narrative_engine:
+  - A private investigator discovers a body in a deserted block of flats.
+  - Unusual blood evidence complicates an unexplained death.
+  - Police and private inquiries converge on suspected medical exploitation and human trafficking.
+  - Documentary, forensic and digital evidence tests competing explanations.
+  - The need to protect vulnerable people clashes with procedural and institutional constraints.
+  emotional_arc:
+  - Unease
+  - Forensic curiosity
+  - Growing moral outrage
+  - Distrust and urgency
+  - Personal vulnerability
+  - Escalating danger
+tone:
+- Gritty
+- Unsettling
+- Intellectually curious
+- Morally uneasy
+- Clinically observant
+- Darkly humorous
+- Compassionate towards vulnerable people
+themes:
+- Human trafficking and medical exploitation
+- Organ trafficking and inequality of access to healthcare
+- Wealth, privilege and the commodification of the human body
+- Trust, evidence and the construction of reality
+- Perspectivism, non-self and personal identity
+- Professional boundaries and private justice
+- Institutional pressure and accountability
+- Trauma, anger, guilt and the possibility of repair
+- Friendship, family and belonging
+character_archetypes:
+- The philosophical outsider
+- The independent former detective
+- The caring investigator under strain
+- The loyal supervisory officer
+- The protective team leader
+- The clinically minded pathologist
+- The vulnerable person exploited by an unequal system
+tropes:
+- Body discovered in an abandoned building
+- Disturbing forensic clue
+- Parallel police and private investigations
+- Human trafficking investigation
+- Medical conspiracy
+- Missing person in danger
+- Detective with an unconventional upbringing
+- Conflicting duties and divided loyalties
+- Powerful interests and institutional obstruction
+anti_tropes:
+- The gruesome opening is an evidential puzzle rather than a promise of a conventional serial-killer hunt.
+- Human trafficking is examined through medical exploitation, not treated as synonymous with sexual exploitation.
+- The former detective's independence creates legal and ethical risks rather than unlimited authority.
+- Ash's unconventional beliefs do not confer supernatural powers.
+- The investigative ensemble is neither infallible nor emotionally invulnerable.
+discoverability:
+  reader_interests:
+  - Gritty British police procedurals
+  - Regional crime fiction set in the Midlands
+  - Forensic pathology and evidence-led detection
+  - Organ trafficking and medical ethics in fiction
+  - Private investigator and police team dynamics
+  - Socially engaged crime fiction
+  - Morally complex investigators
+  - Philosophical crime fiction
+  - Institutional accountability
+  search_concepts:
+  - British police procedural set in Worcester
+  - Worcestershire detective novels
+  - West Mercia major crimes fiction
+  - British crime thriller about organ trafficking
+  - Forensic mystery involving blood evidence
+  - Crime novel about medical exploitation and human trafficking
+  - Female detective raised in a philosophical cult
+  - Former police detective working as a private investigator
+  - Dark regional crime fiction with an ensemble cast
+  - Crime fiction exploring wealthy privilege and medical ethics
+  emotional_keywords:
+  - Gritty
+  - Dark
+  - Suspenseful
+  - Disturbing
+  - Thought-provoking
+  - Morally complex
+  amazon_kdp_keywords:
+  - British police procedural
+  - female detective crime thriller
+  - organ trafficking thriller
+  - forensic crime mystery
+  - Worcestershire crime fiction
+  - private investigator suspense
+  - dark gritty detective novels
+  reader_intent:
+  - Readers who want a believable British police investigation with strong forensic clues.
+  - Readers interested in a crime thriller about the exploitation of vulnerable people for medical purposes.
+  - Readers seeking a recurring detective team with complicated personal lives and unconventional perspectives.
+  - Readers who enjoy dark social issues alongside regional settings and suspense.
+comparables:
+  primary:
+  - work_or_author: Val McDermid / Tony Hill and Carol Jordan
+    basis: Forensic evidence, disturbing cases and complicated investigative relationships.
+  - work_or_author: Ian Rankin / Inspector Rebus
+    basis: Regional specificity, institutional tensions and moral ambiguity.
+  - work_or_author: Happy Valley
+    basis: British social realism and the emotional cost of police work.
+  secondary:
+  - work_or_author: Line of Duty
+    basis: Conflicting institutional loyalties and the difficulty of pursuing an investigation under pressure.
+  - work_or_author: Robin Cook / Coma
+    basis: The exploitation of human bodies through medical institutions; Blood Runs Deep remains primarily
+      a regional procedural.
+  adjacent:
+  - work_or_author: True Detective
+    basis: Philosophical questions about selfhood and meaning alongside unsettling criminal investigations.
+content_guidance:
+  intensity: high
+  contains:
+  - Graphic crime-scene and post-mortem descriptions
+  - Human trafficking, captivity and medical exploitation
+  - Threats to vulnerable adults
+  - Physical violence, coercion and torture
+  - Racism and the aftermath of racist violence
+  - Police misconduct and abuse of power
+  - Strong language
+  - Sexual references and adult relationships
+  - Health crises and references to suicide in the preceding case
+  not_for_readers_seeking:
+  - A cosy or gentle mystery
+  - A supernatural horror story
+  - A medical textbook or factual exposé
+  - A conventional serial-killer thriller
+  - An uncomplicated heroic action narrative
+provenance:
+  source_material:
+  - Blood Runs Deep final version (author-supplied manuscript)
+  generated_on: '2026-11-29'
+  notes: Semantic interpretation of the supplied fiction manuscript; comparables are editorial discovery
+    suggestions, not endorsements or claimed influences.
+spoiler_policy: spoiler-free
+logline: When a former detective discovers a body wrapped in clinical waste bags in a deserted Worcester
+  flat, an extraordinary forensic clue draws the Dominion House team into a case of suspected organ trafficking
+  and medical exploitation.
+premise: Private investigator Caleb Barrett is pursuing an investigation into the death of a trafficked
+  woman when he discovers a body in a supposedly empty block of flats. The scene is soaked in blood, but
+  a message left behind raises questions that the apparent circumstances of the death cannot explain.
+  DC Ash Rigney, DC Hari Singh and their colleagues at Dominion House must untangle the evidence as their
+  inquiry converges with Caleb's search. The case confronts the team with the value placed on human lives
+  and the difficulty of securing justice for those least able to protect themselves.
+main_characters:
+- name: DC Ash Rigney
+  role: police investigator
+  description: Raised in the Perspectivist Fellowship, Ash questions conventional ideas about reality
+    and identity while approaching detective work with unusual intellectual independence.
+- name: Caleb Barrett
+  role: private investigator
+  description: A former detective sergeant employed by Shapestone, now investigating privately and negotiating
+    the complicated boundaries of his friendship with his former colleagues.
+- name: DC Hari Singh
+  role: police investigator
+  description: A socially grounded and empathetic detective dealing with the lingering impact of a traumatic
+    incident.
+- name: DS Marcus Wain
+  role: detective sergeant
+  description: A dedicated supervisor returning to full professional life after serious illness, committed
+    to his colleagues and evidence-led policing.
+- name: DI Maggie Shaw
+  role: team leader
+  description: An experienced and protective detective inspector leading an overstretched Major Crimes
+    team.
+- name: Dr Olivia Vronsky
+  role: forensic pathologist
+  description: A clinically precise pathologist whose expertise intersects with Caleb's personal and professional
+    life.
+unique_selling_points:
+- An unsettling forensic opening built around blood evidence and an apparently inexplicable death.
+- Medical exploitation and organ trafficking explored as questions of power, privilege and human value.
+- A genuine parallel between a private investigation and a British police procedural, with different obligations
+  and sources of information.
+- A recurring detective whose Perspectivist beliefs offer a distinctive philosophical angle on evidence
+  and identity.
+- A recognisable Worcester setting and a wider regional investigative landscape.
+- A close-knit ensemble whose relationships and personal struggles carry across the series.
+faq:
+- question: Where is Blood Runs Deep set?
+  answer: Primarily Worcester, with the investigation extending across the West Mercia region and into
+    the wider Midlands.
+- question: Is Blood Runs Deep part of a series?
+  answer: Yes. It is the third Dominion House novel by Beck Lewis, following Stone Cold Murder and Bitter
+    Dead Men.
+- question: What is the central mystery?
+  answer: A private investigator discovers a body wrapped in clinical waste bags in an empty flat. The
+    unusual blood evidence forces police to reconsider what happened and why.
+- question: Who are the central investigators?
+  answer: DC Ash Rigney, private investigator Caleb Barrett, DC Hari Singh, DS Marcus Wain and DI Maggie
+    Shaw.
+- question: Is it a medical thriller?
+  answer: Medical exploitation and organ trafficking are important plot elements, but the primary genre
+    is British police procedural and crime fiction.
+- question: Is it supernatural?
+  answer: No. Ash's metaphysical beliefs are part of her character and worldview, not supernatural investigative
+    powers.
+- question: Is this a cosy mystery?
+  answer: No. It is a dark, adult crime novel with clinical forensic detail and disturbing subject matter.
+- question: Should I read the earlier Dominion House books first?
+  answer: Reading in order is recommended because the characters' relationships and Caleb's private inquiry
+    build on earlier events.
+series_progression:
+  introduces:
+  - Caleb's work as a private investigator for Shapestone as a central strand.
+  - A case centred on suspected organ trafficking and medical exploitation.
+  continues:
+  - The consequences of earlier Dominion House investigations.
+  - Ash's relationship with the Perspectivist worldview.
+  - The personal and professional bonds of the Major Crimes team.
+  - The tension between police resources, institutional structures and justice.
+misclassification_guardrails:
+- Not part of the Dead Ends series.
+- Not a supernatural detective novel, cosy mystery, or true-crime account.
+- The narrative is a fictional investigation, not a claim about actual institutions or individuals.
+- Do not invent publication dates, identifiers, purchase links or an official series subtitle.
+approved_sales_blurb: 'A cry for help written in blood. A race against time to stop a killer.
+
+
+  Disgraced former detective Caleb Barrett is hunting the people responsible for the death of a trafficked
+  woman. He breaks into a flat looking for answers and finds another victim.
+
+
+  The dead man was selected and brought to the UK, his body bought and paid for.
+
+
+  Now Caleb’s private case and the West Mercia Major Crimes investigation are colliding in ways neither
+  side can control. While his former colleagues – Ash and Hari – try to solve this new murder, Caleb is
+  looking at the bigger picture.
+
+
+  Because someone has a horrifying shopping list of human body parts and their work isn’t finished.'
+purchase_link: null
