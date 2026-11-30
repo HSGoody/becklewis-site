@@ -26,15 +26,15 @@
 </div></section>
 <section class="about"><h2>Über Beck Lewis</h2><p>Beck Lewis schreibt britische Kriminalromane und psychologische Thriller über Menschen in Ausnahmesituationen, dunkle Geheimnisse und die Suche nach der Wahrheit.</p></section>
 </main>
-<footer>© 2026 Beck Lewis · Goody and Grant Narrative Works Ltd<br><button type="button" id="privacy-settings" class="privacy-settings">Datenschutzeinstellungen</button><!-- TODO: Insert verified Impressum and Datenschutzerklärung links before launch. --></footer>
+<footer>© 2026 Beck Lewis · Goody and Grant Narrative Works Ltd<br><button type="button" id="privacy-settings" class="privacy-settings">Datenschutzeinstellungen</button> <a href="datenschutz.html">Datenschutz</a> · <a href="impressum.html">Impressum</a></footer>
 <aside id="consent" class="consent" aria-label="Datenschutzeinstellungen" hidden>
-<h2>Datenschutzeinstellungen</h2><p>Mit Ihrer Einwilligung verwenden wir den Meta-Pixel, um die Wirksamkeit unserer Werbung zu messen. Dabei können Informationen über Ihren Besuch und Ihre Klicks an Meta übermittelt werden. Die Einwilligung ist freiwillig und kann jederzeit über die Datenschutzeinstellungen widerrufen werden. Die Links zu Amazon funktionieren auch ohne Einwilligung.</p>
+<h2>Datenschutzeinstellungen</h2><p>Mit Ihrer Einwilligung verwenden wir den Meta-Pixel, um die Wirksamkeit unserer Werbung zu messen. Dabei können Informationen über Ihren Besuch und Ihre Klicks an Meta übermittelt werden. Die Einwilligung ist freiwillig und kann jederzeit über die Datenschutzeinstellungen widerrufen werden. Die Links zu Amazon funktionieren auch ohne Einwilligung. Weitere Informationen finden Sie in unserer <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
 <div class="choices"><button type="button" id="reject">Ablehnen</button><button type="button" id="accept">Akzeptieren</button></div></aside>
 <script>
 (()=>{
- const key='deadends_de_meta_consent_v1';
+ const key='deadends_de_meta_consent_v2';
  // Set true only after the verified legal and privacy links have been installed.
- const trackingEnabled=false;
+ const trackingEnabled=true;
  let choice=null, loaded=false;
  try {choice=localStorage.getItem(key);} catch(e){}
  const banner=document.getElementById('consent');
